@@ -1,0 +1,284 @@
+/* CSS RESET dan style dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #1e293b;
+    background-color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Flexbox layout utama */
+.app-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 20px;
+}
+
+/* Header dengan flexbox */
+header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: white;
+    padding: 2rem 1.5rem;
+    border-radius: 0 0 2rem 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.header-content h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.header-content p {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+}
+
+/* Navigasi - flexbox */
+nav {
+    background-color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 60px;
+    margin: 1.5rem 0 2rem 0;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-links a:hover {
+    color: #0f172a;
+    transform: translateY(-1px);
+}
+
+.nav-links a i {
+    font-size: 1.1rem;
+}
+
+.dicoding-link {
+    background-color: #0f172a;
+    color: white !important;
+    padding: 0.5rem 1.25rem;
+    border-radius: 40px;
+    margin-left: auto;
+}
+
+.dicoding-link:hover {
+    background-color: #1e293b;
+    color: white !important;
+}
+
+/* Main content dengan flexbox */
+.main-aside-container {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    flex: 1;
+}
+
+/* Elemen <main> */
+main {
+    flex: 3;
+    min-width: 0;
+}
+
+/* Styling artikel */
+article {
+    background: white;
+    border-radius: 24px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+}
+
+article h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #0f172a;
+    border-left: 5px solid #3b82f6;
+    padding-left: 1rem;
+}
+
+article h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 1.5rem 0 0.75rem;
+    color: #1e293b;
+}
+
+article p {
+    color: #334155;
+    margin-bottom: 1rem;
+}
+
+article ul {
+    list-style-position: inside;
+    margin: 0.5rem 0 1rem;
+    color: #475569;
+}
+
+article li {
+    margin-bottom: 0.3rem;
+}
+
+code {
+    background: #eef2ff;
+    padding: 0.2rem 0.4rem;
+    border-radius: 6px;
+    font-family: monospace;
+    color: #1e40af;
+}
+
+/* Aside - flexbox untuk kontennya */
+aside {
+    flex: 1;
+    min-width: 250px;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 24px;
+    padding: 1.8rem 1.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+    border: 1px solid #e2e8f0;
+    position: sticky;
+    top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 1rem 0 0.25rem;
+    color: #0f172a;
+}
+
+.profile-card .title {
+    color: #64748b;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+/* Foto di aside */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #3b82f6;
+    box-shadow: 0 10px 15px -3px rgba(59,130,246,0.3);
+    margin-bottom: 0.5rem;
+}
+
+.bio-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: #f1f5f9;
+    border-radius: 16px;
+    margin: 0.5rem 0;
+    text-align: left;
+}
+
+.bio-item i {
+    width: 24px;
+    color: #3b82f6;
+    font-size: 1.2rem;
+}
+
+.bio-item span {
+    color: #334155;
+    font-weight: 500;
+}
+
+/* Footer */
+footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 2rem 2rem 0 0;
+    margin-top: 2rem;
+    font-size: 0.95rem;
+}
+
+footer p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+footer a {
+    color: #94a3b8;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* Responsivitas */
+@media (max-width: 768px) {
+    .main-aside-container {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .dicoding-link {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .header-content h1 {
+        font-size: 2rem;
+    }
+}
